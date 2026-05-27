@@ -1,0 +1,12 @@
+name: Runik AI
+  website_url: https://runikapp.com
+  source_code_url: https://github.com/eZhing/runik-ai
+  description: Chat-first business management platform. Describe your business in natural language and AI creates tables, dashboards, kanban, reports, and sample data. 25 industry templates,
+  MCP protocol support, per-tenant SQLite isolation.
+  licenses:
+    - AGPL-3.0
+  platforms:
+    - Nodejs
+  tags:
+    - Software Development - Low Code
+  demo_url: https://runikapp.com/app/
